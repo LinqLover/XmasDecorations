@@ -1,7 +1,7 @@
 accessing
 collectCredits
 
-	^ (self resourceSelectors
+	^ (((self resourceSelectors
 		collect: [ :selector | selector ->
 			(((self lookupSelector: selector) pragmas
 				select: [ :pragma | pragma keyword beginsWith: #xmasResourceBy: ])
@@ -12,7 +12,8 @@ collectCredits
 							with: message arguments allButFirst
 							collect: [ :keyword :arg |
 								keyword , ' ' , arg])
-									joinSeparatedBy: $ ) ] ]) ]
-		as: Dictionary)
+									joinSeparatedBy: $ ) ] ]) ])
 			reject: [ :association |
-				association value isEmpty ].
+				association value isEmpty ])
+					sorted: [:association | association key] ascending)
+						as: OrderedDictionary
