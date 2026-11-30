@@ -1,4 +1,4 @@
-# XmasDecorations [![Build Status](https://travis-ci.com/LinqLover/XmasDecorations.svg?branch=master)](https://travis-ci.com/LinqLover/XmasDecorations)
+# XmasDecorations [![Tests](https://github.com/LinqLover/XmasDecorations/actions/workflows/tests.yml/badge.svg)](https://github.com/LinqLover/XmasDecorations/actions/workflows/tests.yml)
 
 ## Features (a selection)
 ⭐ a Christmas theme (compatible with your preferred UI theme, supports both light & dark mode)  
