@@ -7,7 +7,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        smalltalk: [Squeak64-5.3, Squeak64-6.0, Squeak64-6.1, Squeak64-trunk]
+        smalltalk:
+          - Squeak64-5.3
+          - Squeak64-6.0
+          #- Squeak64-6.1  # Not yet supported (https://github.com/hpi-swa/smalltalkCI/issues/698)
+          - Squeak64-trunk
     name: ${{ matrix.smalltalk }}
     steps:
       - uses: actions/checkout@v4
